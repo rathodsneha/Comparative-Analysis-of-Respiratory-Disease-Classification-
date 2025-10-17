@@ -1,0 +1,4 @@
+Model,Test Accuracy,Test Loss,Performance
+CNN,1.0000,1.5957,Excellent
+LSTM,1.0000,1.5609,Excellent
+CNN-LSTM,1.0000,1.5833,Excellent

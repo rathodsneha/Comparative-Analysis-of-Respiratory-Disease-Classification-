@@ -1,0 +1,9 @@
+import os
+import librosa
+
+selected_file = "path/to/your/audio/file.wav"  # Replace with the actual file path
+
+if os.path.exists(selected_file):
+    y, sr = librosa.load(selected_file, sr=None)
+else:
+    print(f"File not found: {selected_file}")
